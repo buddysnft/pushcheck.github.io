@@ -62,12 +62,29 @@ Canonical URLs and structured product identity URLs remain untagged. The group
 invitation flow, including its App Store link, stays separate and unchanged.
 Tracking query changes do not change page publication dates or sitemap `lastmod`.
 
+## Friends guide counters
+
+Only the friends guide loads `friends-guide-metrics.js`. A visit is one top-level
+page load first shown in a foreground tab. A reload counts again. Switching
+tabs or restoring the same document from the browser history cache does not.
+The first ordinary or middle-click activation of an eligible App Store link
+increments both clicks and visits with a click. Later activations in the same
+document increment clicks. Keyboard activation of a link also counts.
+The counts include the guide's default and indicated-AI link destinations.
+
+Each request sends just a fixed event name, without cookies, referrers or a
+visitor ID. The Firebase function uses the UTC date at receipt. Separate visits
+and clicks may arrive on different days. Script blockers, network failures,
+privacy preferences and browser context-menu actions can leave events uncounted.
+The figures count browser events and can include repeated visits by one person.
+Apple reports first-time downloads separately under its own attribution rules.
+
 Before publishing:
 
 ```sh
 python3 scripts/check_search_readiness.py
 python3 scripts/check_campaign_links.py
-node --test scripts/test_campaign_links.js
+node --test scripts/test_campaign_links.js scripts/test_friends_guide_metrics.js
 ```
 
 For the source helper change, verify that every page byte outside ordinary
