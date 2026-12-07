@@ -17,7 +17,7 @@ separators as `&amp;`. The links work without JavaScript.
 | `/brand-facts.html` | `web_brand_facts` | 7 |
 | `/blog.html` | `web_blog` | 4 |
 | `/blog/best-push-up-tracker-app` | `web_tracker_guide` | 3 |
-| `/blog/push-up-challenge-app-for-friends` | `web_friends_guide` | 3 |
+| `/blog/push-up-challenge-app-for-friends` | `web_friends_guide` | 4 |
 | `/guides/push-ups-apple-health.html` | `web_apple_health` | 3 |
 | `/reviews.html` | `web_reviews` | 7 |
 | `/404.html` | `web_404` | 2 |
@@ -28,7 +28,7 @@ source indication exists. Read campaign performance in App Store Connect.
 
 ## Indicated AI source on the landing page
 
-The deferred, first-party `campaign-links.js` helper can change only the 44
+The deferred, first-party `campaign-links.js` helper can change only the 45
 validated App Store link destinations above. It selects a fixed campaign from
 the following source indications:
 

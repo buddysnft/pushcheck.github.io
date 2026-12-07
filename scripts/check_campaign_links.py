@@ -29,7 +29,7 @@ CAMPAIGNS = {
     "brand-facts.html": ("web_brand_facts", 7),
     "blog.html": ("web_blog", 4),
     "blog/best-push-up-tracker-app.html": ("web_tracker_guide", 3),
-    "blog/push-up-challenge-app-for-friends.html": ("web_friends_guide", 3),
+    "blog/push-up-challenge-app-for-friends.html": ("web_friends_guide", 4),
     "guides/push-ups-apple-health.html": ("web_apple_health", 3),
     "reviews.html": ("web_reviews", 7),
     "404.html": ("web_404", 2),
